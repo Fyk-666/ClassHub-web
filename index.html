@@ -61,38 +61,307 @@
 
     <div class="hero__phone-wrap" data-depth="0.04">
       <div id="phone" class="phone">
-        <div class="phone__screen">
-          <div class="phone__tabs">
-            <button class="tab tab--active" type="button">计划</button>
-            <button class="tab" type="button">专注</button>
-            <button class="tab" type="button">森林</button>
-            <button class="tab" type="button">我的</button>
+        <div class="phone__screen phone__screen--light">
+          <div class="app-ui">
+            <!-- Header -->
+            <div class="app-ui__header">
+              <div class="app-ui__statusbar">
+                <span class="app-ui__time">7:15</span>
+                <span class="app-ui__icons">📶 🔋</span>
+              </div>
+              <h1 class="app-ui__title">学习中心</h1>
+              <p class="app-ui__subtitle">把今日、近期、长期放在同一个页面里看。</p>
+            </div>
+
+            <!-- Greeting -->
+            <div class="app-ui__section">
+              <div class="app-ui__greeting">
+                <p class="app-ui__hello">晚上好</p>
+                <p class="app-ui__task-status">今天没有待办任务</p>
+                <p class="app-ui__meta">已专注 0 分钟</p>
+              </div>
+
+              <!-- Focus ring + indicators -->
+              <div class="app-ui__stats-row">
+                <div class="app-ui__ring-wrap">
+                  <div class="app-ui__ring">
+                    <svg viewBox="0 0 120 120" width="72" height="72">
+                      <circle cx="60" cy="60" r="54" fill="none" stroke="#e8ecf1" stroke-width="10"/>
+                      <circle cx="60" cy="60" r="54" fill="none" stroke="#4b70e2" stroke-width="10" stroke-linecap="round"
+                              stroke-dasharray="339.292 339.292" stroke-dashoffset="339.292" transform="rotate(-90 60 60)"/>
+                    </svg>
+                    <div class="app-ui__ring-text">
+                      <span class="app-ui__ring-num">0</span>
+                      <span class="app-ui__ring-label">专注</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="app-ui__indicators">
+                  <div class="app-ui__ind">
+                    <span class="app-ui__dot app-ui__dot--red"></span>
+                    <div class="app-ui__ind-body">
+                      <span class="app-ui__ind-val">0%</span>
+                      <span class="app-ui__ind-name">专注</span>
+                    </div>
+                  </div>
+                  <div class="app-ui__ind">
+                    <span class="app-ui__dot app-ui__dot--green"></span>
+                    <div class="app-ui__ind-body">
+                      <span class="app-ui__ind-val">100 分</span>
+                      <span class="app-ui__ind-name">屏幕健康</span>
+                    </div>
+                  </div>
+                  <div class="app-ui__ind">
+                    <span class="app-ui__dot app-ui__dot--blue"></span>
+                    <div class="app-ui__ind-body">
+                      <span class="app-ui__ind-val">85%</span>
+                      <span class="app-ui__ind-name">学习占比</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <a class="app-ui__link" href="#">屏幕使用报告 ›</a>
+            </div>
+
+            <!-- Tree card -->
+            <div class="app-ui__card app-ui__card--tree">
+              <span class="app-ui__tree-icon">🌳</span>
+              <div class="app-ui__tree-body">
+                <p class="app-ui__tree-title">橡树 · 成树</p>
+                <p class="app-ui__tree-desc">今日种 0 棵 · 成 2 棵 · 累计 248 分钟</p>
+              </div>
+              <span class="app-ui__chevron">›</span>
+            </div>
+
+            <!-- Plan empty notice -->
+            <div class="app-ui__notice">
+              <div class="app-ui__notice-head">
+                <span class="app-ui__notice-icon">✦</span>
+                <span>今日计划已清空</span>
+              </div>
+              <p class="app-ui__notice-body">今天的计划都完成了，可以为明天创建新计划，保持节奏。</p>
+              <div class="app-ui__notice-actions">
+                <button class="app-ui__btn app-ui__btn--primary" type="button">接受调整</button>
+                <button class="app-ui__btn" type="button">保持原计划</button>
+              </div>
+            </div>
+
+            <!-- Exam countdown -->
+            <div class="app-ui__subcard">
+              <p class="app-ui__subcard-title">考试倒计时</p>
+              <p class="app-ui__subcard-desc">还没有进行中的考试，录入一场考试自动分解每日复习任务。</p>
+              <a class="app-ui__sublink" href="#">点击进入考试倒计时页，查看逐日复习任务分解。</a>
+            </div>
+
+            <!-- Today overview -->
+            <div class="app-ui__subcard">
+              <div class="app-ui__subcard-head">
+                <span class="app-ui__subcard-label">今日概览</span>
+              </div>
+              <div class="app-ui__overview">
+                <div class="app-ui__ov-item">
+                  <span class="app-ui__ov-name">待做</span>
+                  <span class="app-ui__ov-num">0</span>
+                </div>
+                <div class="app-ui__ov-item">
+                  <span class="app-ui__ov-name">计划</span>
+                  <span class="app-ui__ov-num">4</span>
+                </div>
+                <div class="app-ui__ov-item">
+                  <span class="app-ui__ov-name">目标</span>
+                  <span class="app-ui__ov-num">0</span>
+                </div>
+              </div>
+              <p class="app-ui__hint">长按任务可以编辑或删除，勾选即视为今日完成。</p>
+            </div>
+
+            <!-- Stats entry -->
+            <div class="app-ui__subcard">
+              <div class="app-ui__subcard-head">
+                <span class="app-ui__subcard-label">统计报表</span>
+              </div>
+              <div class="app-ui__entry">
+                <div class="app-ui__entry-body">
+                  <p class="app-ui__entry-title">周/月专注统计</p>
+                  <p class="app-ui__entry-desc">查看近 7 天与近 30 天专注趋势、金币收支。</p>
+                </div>
+                <span class="app-ui__chevron">›</span>
+              </div>
+            </div>
+
+            <!-- Quick actions -->
+            <div class="app-ui__subcard">
+              <div class="app-ui__subcard-head">
+                <span class="app-ui__subcard-label">快速操作</span>
+              </div>
+              <div class="app-ui__actions">
+                <button class="app-ui__action-btn app-ui__action-btn--primary" type="button">创建近期计划</button>
+                <button class="app-ui__action-btn" type="button">创建长期目标</button>
+                <button class="app-ui__action-btn" type="button">导入智能计划</button>
+              </div>
+            </div>
+
+            <!-- Growth route -->
+            <div class="app-ui__subcard">
+              <div class="app-ui__subcard-head">
+                <span class="app-ui__subcard-label">成长路线</span>
+              </div>
+              <div class="app-ui__route">
+                <div class="app-ui__route-item">
+                  <span class="app-ui__route-tag app-ui__route-tag--done">已到期末</span>
+                  <span class="app-ui__route-text">2026-08-15 ——【数学】预习九年级上册剩余内容 · 中 优先级</span>
+                </div>
+                <div class="app-ui__route-item">
+                  <span class="app-ui__route-tag app-ui__route-tag--done">已到期末</span>
+                  <span class="app-ui__route-text">2026-08-10 ——英语阅读 · 中 优先级</span>
+                </div>
+                <div class="app-ui__route-item">
+                  <span class="app-ui__route-tag app-ui__route-tag--done">已到期末</span>
+                  <span class="app-ui__route-text">2026-08-09 ——【英语】单词朗读背诵自默打卡 · 中 优先级</span>
+                </div>
+              </div>
+              <p class="app-ui__hint">目标为节点，计划为里程碑，越往下越接近今天的任务。</p>
+            </div>
+
+            <!-- Plans list -->
+            <div class="app-ui__subcard">
+              <div class="app-ui__subcard-head app-ui__subcard-head--between">
+                <span class="app-ui__subcard-label">计划与目标</span>
+                <span class="app-ui__batch">批量</span>
+              </div>
+              <div class="app-ui__plan-list">
+                <div class="app-ui__plan">
+                  <p class="app-ui__plan-title">近期计划：【数学】预习九年级上册剩余内容</p>
+                  <p class="app-ui__plan-meta">日期: 2026-08-15 · 中</p>
+                  <div class="app-ui__plan-ops">
+                    <a href="#">编辑</a>
+                    <a href="#">复制</a>
+                    <a href="#">删除</a>
+                  </div>
+                </div>
+                <div class="app-ui__plan">
+                  <p class="app-ui__plan-title">近期计划：英语阅读</p>
+                  <p class="app-ui__plan-meta">日期: 2026-08-10 | 已完成 · 中</p>
+                  <div class="app-ui__plan-ops">
+                    <a href="#">编辑</a>
+                    <a href="#">复制</a>
+                    <a href="#">删除</a>
+                  </div>
+                </div>
+                <div class="app-ui__plan">
+                  <p class="app-ui__plan-title">近期计划：【英语】单词朗读背诵自默打卡</p>
+                  <p class="app-ui__plan-meta">日期: 2026-08-09 · 中</p>
+                  <div class="app-ui__plan-ops">
+                    <a href="#">编辑</a>
+                    <a href="#">复制</a>
+                    <a href="#">删除</a>
+                  </div>
+                </div>
+                <div class="app-ui__plan">
+                  <p class="app-ui__plan-title">近期计划：【英语】阅读英文小说/短篇并准备分享</p>
+                  <p class="app-ui__plan-meta">日期: 2026-08-09 · 中</p>
+                  <div class="app-ui__plan-ops">
+                    <a href="#">编辑</a>
+                    <a href="#">复制</a>
+                    <a href="#">删除</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Heatmap -->
+            <div class="app-ui__subcard">
+              <div class="app-ui__subcard-head app-ui__subcard-head--between">
+                <span class="app-ui__subcard-label">学习强度</span>
+                <span class="app-ui__subcard-corner">最近 4 周</span>
+              </div>
+              <p class="app-ui__mini-title">学习强度</p>
+              <div class="app-ui__heatmap">
+                <div class="app-ui__hm-labels">
+                  <span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span>
+                </div>
+                <div class="app-ui__hm-grid">
+                  <!-- 4 rows × 7 cols -->
+                  <span></span><span></span><span></span><span class="hm--1"></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span class="hm--2"></span><span></span><span class="hm--1"></span><span></span>
+                  <span></span><span class="hm--2"></span><span class="hm--3"></span><span></span><span class="hm--1"></span><span class="hm--3"></span><span></span>
+                  <span></span><span class="hm--1"></span><span class="hm--1"></span><span class="hm--1"></span><span class="hm--2"></span><span></span><span></span>
+                </div>
+              </div>
+              <p class="app-ui__hint">颜色越深代表那一天专注得越久。</p>
+            </div>
+
+            <!-- Calendar -->
+            <div class="app-ui__subcard">
+              <div class="app-ui__subcard-head app-ui__subcard-head--between">
+                <span class="app-ui__mini-title">学习日历</span>
+                <div class="app-ui__cal-nav">
+                  <span>2026 年 8 月</span>
+                  <span class="app-ui__arrows">‹ ›</span>
+                </div>
+              </div>
+              <div class="app-ui__cal">
+                <div class="app-ui__cal-weekdays">
+                  <span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span>
+                </div>
+                <div class="app-ui__cal-days">
+                  <span class="cal-dim"></span><span class="cal-dim"></span><span class="cal-dim"></span><span class="cal-dim"></span><span class="cal-dim"></span>
+                  <span>1</span><span>2</span>
+                  <span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span>
+                  <span class="cal-blue">9<div class="cal-tag cal-tag--g">【英语】</div></span>
+                  <span class="cal-blue">10<div class="cal-tag cal-tag--y">英语阅读</div></span>
+                  <span>11</span><span>12</span><span>13</span><span>14</span>
+                  <span class="cal-green">15<div class="cal-tag cal-tag--b">【数学】</div></span>
+                  <span>16</span><span>17</span><span class="cal-today">18</span><span>19</span><span>20</span><span>21</span><span>22</span>
+                  <span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span>
+                  <span>30</span><span>31</span>
+                </div>
+              </div>
+              <p class="app-ui__hint">蓝色是计划，绿色是目标截止日。</p>
+            </div>
+
+            <!-- Daily focus -->
+            <div class="app-ui__subcard">
+              <div class="app-ui__subcard-head app-ui__subcard-head--between">
+                <span class="app-ui__mini-title">每日专注</span>
+                <span class="app-ui__remain">剩余 0 项</span>
+              </div>
+              <div class="app-ui__filters">
+                <span class="app-ui__filter app-ui__filter--active">全部</span>
+                <span class="app-ui__filter">高</span>
+                <span class="app-ui__filter">中</span>
+                <span class="app-ui__filter">低</span>
+                <span class="app-ui__filter">无</span>
+                <span class="app-ui__filter">标记</span>
+              </div>
+              <p class="app-ui__empty">今天还没有计划，先去创建一条近期计划吧。</p>
+              <p class="app-ui__hint">日期为今天的计划会显示在这里，完成它即可积累专注与金币。</p>
+            </div>
+
           </div>
-          <div class="phone__panel">
-            <svg viewBox="0 0 200 240" width="200" height="220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <!-- small progress ring -->
-              <circle cx="60" cy="60" r="34" stroke="rgba(255,255,255,0.08)" stroke-width="8"/>
-              <circle cx="60" cy="60" r="34" stroke="#34D399" stroke-width="8" stroke-linecap="round"
-                      stroke-dasharray="213.6 213.6" stroke-dashoffset="120"
-                      transform="rotate(-90 60 60)"/>
-              <text x="60" y="66" text-anchor="middle" class="mono" fill="#A7F3D0" font-size="15" font-family="ui-monospace,monospace">68%</text>
 
-              <!-- plan card -->
-              <rect x="16" y="112" width="122" height="44" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.10)"/>
-              <rect x="26" y="124" width="42" height="6" rx="3" fill="#34D399"/>
-              <rect x="26" y="136" width="86" height="5" rx="2.5" fill="rgba(255,255,255,0.18)"/>
-
-              <!-- focus chip -->
-              <rect x="148" y="16" width="44" height="52" rx="12" fill="rgba(52,211,153,0.14)" stroke="rgba(52,211,153,0.35)"/>
-              <text x="170" y="38" text-anchor="middle" fill="#A7F3D0" font-size="13" font-family="ui-monospace,monospace">25</text>
-              <text x="170" y="56" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="9">:00</text>
-
-              <!-- small tree -->
-              <path d="M100 205V175" stroke="#FBBF24" stroke-width="4" stroke-linecap="round"/>
-              <circle cx="100" cy="166" r="14" fill="#34D399"/>
-              <circle cx="88" cy="178" r="9" fill="#10B981"/>
-              <circle cx="112" cy="178" r="9" fill="#10B981"/>
-            </svg>
+          <!-- Bottom nav (fixed at screen bottom) -->
+          <div class="app-ui__bottom-nav">
+            <div class="app-ui__nav-item app-ui__nav-item--active">
+              <span class="app-ui__nav-icon">🏠</span>
+              <span class="app-ui__nav-label">学习中心</span>
+            </div>
+            <div class="app-ui__nav-item">
+              <span class="app-ui__nav-icon">⏱</span>
+              <span class="app-ui__nav-label">专注流</span>
+            </div>
+            <div class="app-ui__nav-mic">
+              <span class="app-ui__nav-mic-inner">🎤</span>
+            </div>
+            <div class="app-ui__nav-item">
+              <span class="app-ui__nav-icon">🏆</span>
+              <span class="app-ui__nav-label">成就</span>
+            </div>
+            <div class="app-ui__nav-item">
+              <span class="app-ui__nav-icon">👤</span>
+              <span class="app-ui__nav-label">我的</span>
+            </div>
           </div>
         </div>
       </div>
@@ -266,6 +535,108 @@
         <h3 class="card__title">语音创建计划</h3>
         <p class="card__desc">一句话，生成明天的计划。</p>
       </article>
+    </div>
+  </section>
+
+  <!-- ============ Learning Center ============ -->
+  <section id="learning-center" class="learning-center">
+    <div class="section-head" data-reveal>
+      <span class="section-head__tag">学习中心</span>
+      <h2 class="section-head__title">把今日、近期、长期放在同一个页面里看</h2>
+      <p class="section-head__desc">一目了然的任务概览、智能节奏调整、可视化学习日历与专注热力图，让每一天的学习都有迹可循。</p>
+    </div>
+
+    <div class="lc-grid">
+      <article class="lc-card glass" data-reveal style="--d:0.05s">
+        <div class="lc-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="4" width="20" height="20" rx="5" stroke="#34D399" stroke-width="1.5"/>
+            <path d="M10 14h8M14 10v8" stroke="#34D399" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3 class="lc-card__title">统一概览</h3>
+        <p class="lc-card__desc">待做、计划、目标三栏实时汇总，今日状态一秒掌握，不再遗漏任何任务节点。</p>
+      </article>
+
+      <article class="lc-card glass" data-reveal style="--d:0.12s">
+        <div class="lc-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M7 14c0-4 3-7 7-7s7 3 7 7-3 7-7 7" stroke="#22D3EE" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M21 21l3 3" stroke="#22D3EE" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3 class="lc-card__title">智能调整</h3>
+        <p class="lc-card__desc">计划完成后自动提示「接受调整」或「保持原计划」，灵活适应变化，节奏由你掌控。</p>
+      </article>
+
+      <article class="lc-card glass" data-reveal style="--d:0.19s">
+        <div class="lc-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="5" width="20" height="18" rx="3" stroke="#FBBF24" stroke-width="1.5"/>
+            <path d="M4 10h20" stroke="#FBBF24" stroke-width="1.5"/>
+            <circle cx="9" cy="7.5" r="1" fill="#FBBF24"/>
+            <circle cx="14" cy="7.5" r="1" fill="#FBBF24"/>
+            <circle cx="19" cy="7.5" r="1" fill="#FBBF24"/>
+          </svg>
+        </div>
+        <h3 class="lc-card__title">学习日历</h3>
+        <p class="lc-card__desc">蓝色标记计划日，绿色标记目标截止日，高亮「今天」——全局时间线清晰可见。</p>
+      </article>
+
+      <article class="lc-card glass" data-reveal style="--d:0.26s">
+        <div class="lc-card__icon" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="3" y="14" width="6" height="11" rx="2" fill="#34D399" opacity="0.35"/>
+            <rect x="11" y="9" width="6" height="16" rx="2" fill="#34D399" opacity="0.55"/>
+            <rect x="19" y="4" width="6" height="21" rx="2" fill="#34D399" opacity="0.85"/>
+          </svg>
+        </div>
+        <h3 class="lc-card__title">专注热力图</h3>
+        <p class="lc-card__desc">近 4 周学习强度可视化，颜色越深代表专注越久，用数据见证自己的成长轨迹。</p>
+      </article>
+    </div>
+
+    <div class="lc-preview glass" data-reveal>
+      <div class="lc-preview__header">
+        <span class="lc-preview__dot" style="background:#ff5f57"></span>
+        <span class="lc-preview__dot" style="background:#febc2e"></span>
+        <span class="lc-preview__dot" style="background:#28c840"></span>
+        <span class="lc-preview__title">学习中心 · ClassHub</span>
+      </div>
+      <div class="lc-preview__body">
+        <div class="lc-preview__left">
+          <div class="lc-preview__ring">
+            <svg viewBox="0 0 120 120" width="90" height="90">
+              <circle cx="60" cy="60" r="54" fill="none" stroke="rgba(75,112,226,0.12)" stroke-width="10"/>
+              <circle cx="60" cy="60" r="54" fill="none" stroke="#4b70e2" stroke-width="10" stroke-linecap="round"
+                      stroke-dasharray="339.292 339.292" stroke-dashoffset="120" transform="rotate(-90 60 60)"/>
+            </svg>
+            <div class="lc-preview__ring-text">
+              <span class="lc-preview__ring-num">68</span>
+              <span class="lc-preview__ring-label">分钟专注</span>
+            </div>
+          </div>
+          <div class="lc-preview__stats">
+            <div class="lc-preview__stat">
+              <span class="lc-preview__stat-val">100</span>
+              <span class="lc-preview__stat-name">屏幕健康</span>
+            </div>
+            <div class="lc-preview__stat">
+              <span class="lc-preview__stat-val">85%</span>
+              <span class="lc-preview__stat-name">学习占比</span>
+            </div>
+          </div>
+        </div>
+        <div class="lc-preview__right">
+          <div class="lc-preview__heatmap">
+            <div class="lc-hm-row"><span></span><span></span><span></span><span class="hm-1"></span><span></span><span></span><span></span></div>
+            <div class="lc-hm-row"><span></span><span></span><span></span><span class="hm-2"></span><span></span><span class="hm-1"></span><span></span></div>
+            <div class="lc-hm-row"><span></span><span class="hm-2"></span><span class="hm-3"></span><span></span><span class="hm-1"></span><span class="hm-3"></span><span></span></div>
+            <div class="lc-hm-row"><span></span><span class="hm-1"></span><span class="hm-1"></span><span class="hm-1"></span><span class="hm-2"></span><span></span><span></span></div>
+          </div>
+          <p class="lc-preview__caption">最近 4 周专注强度</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -559,7 +930,7 @@
 
     <div class="sync__timeline" data-reveal>
       <div class="tl-item">
-        <span class="tl-item__time mono">09:00</span>
+        <span class="tl-item__time mono">21:00</span>
         <div class="tl-item__body">
           <span class="tl-item__title">指标核对</span>
           <span class="tl-item__desc">每日定时核对当天学习指标完成情况</span>
@@ -656,7 +1027,7 @@
     <div class="download__card glass" data-reveal>
       <h2 class="download__title">现在，开始种下你的第一棵树。</h2>
       <p class="download__desc">零广告、零跟踪、零云端账户。下载 ClassHub，把每一分钟专注锻造成属于自己的森林。</p>
-      <a class="btn btn--primary btn--big" href="#">下载 ClassHub APK</a>
+      <a class="btn btn--primary btn--big" href="testapp-release.apk" download>下载 ClassHub APK</a>
       <div class="download__meta mono">v1.0.2 · minSdk 26 · targetSdk 36</div>
     </div>
   </section>

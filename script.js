@@ -946,6 +946,21 @@
   }
 
   /* --------------------------------------------------------------------- *
+   * 16. PHONE BOTTOM NAV — highlight switching inside preview
+   * --------------------------------------------------------------------- */
+  function initPhoneNav() {
+    var items = $all('.app-ui__nav-item');
+    if (!items.length) return;
+
+    items.forEach(function (el) {
+      el.addEventListener('click', function () {
+        items.forEach(function (i) { i.classList.remove('app-ui__nav-item--active'); });
+        el.classList.add('app-ui__nav-item--active');
+      });
+    });
+  }
+
+  /* --------------------------------------------------------------------- *
    * 1. BOOT — DOMContentLoaded
    * --------------------------------------------------------------------- */
   function boot() {
@@ -966,6 +981,7 @@
     initSync();
     initNavScroll();
     initRipple();
+    initPhoneNav();
   }
 
   if (document.readyState === 'loading') {
